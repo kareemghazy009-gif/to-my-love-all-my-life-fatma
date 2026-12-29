@@ -1,0 +1,1601 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>غريبي المفضل | رسالة خاصة</title>
+  <meta name="description" content="رسالة صغيرة من القلب… اضغط لفتح الظرف" />
+  <meta property="og:title" content="غريبي المفضل | رسالة خاصة" />
+  <meta property="og:description" content="رسالة صغيرة من القلب… اضغط لفتح الظرف" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#141826" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%239b2f48'/%3E%3Cpath d='M32 47s-15-9.2-19.2-18.6C9.8 21.8 14.2 15 21.6 15c4 0 7.4 2.2 10.4 5.8C35 17.2 38.4 15 42.4 15c7.4 0 11.8 6.8 8.8 13.4C47 37.8 32 47 32 47z' fill='%23f7d2da'/%3E%3C/svg%3E"
+  />
+
+  <!-- Arabic typography (gracefully falls back to system Arabic serif/sans when offline or restricted) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --desk-bg-1: #111524;
+      --desk-bg-2: #1c2238;
+      --desk-glow: rgba(214, 98, 128, 0.14);
+      --desk-gold-glow: rgba(218, 180, 120, 0.10);
+
+      --env-body-1: #1d233a;
+      --env-body-2: #161b2e;
+      --env-flap-1: #232a45;
+      --env-flap-2: #1b2136;
+      --env-inner: #f1e6d2;
+      --env-gold: rgba(216, 183, 126, 0.45);
+      --env-gold-soft: rgba(216, 183, 126, 0.22);
+
+      --wax-1: #c9526c;
+      --wax-2: #982f47;
+      --wax-3: #6c1c2f;
+      --wax-highlight: rgba(255, 214, 222, 0.42);
+
+      --font-calligraphy: "Aref Ruqaa", "Traditional Arabic", "Arabic Typesetting", "Geeza Pro", "Amiri", Georgia, serif;
+      --font-letter: "Amiri", "Traditional Arabic", "Noto Naskh Arabic", "Geeza Pro", "DejaVu Serif", Georgia, serif;
+      --font-ui: "Tajawal", "Segoe UI", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+
+      /* Letter Theme: Ivory Heirloom (default) */
+      --paper-bg-1: #fcf7ee;
+      --paper-bg-2: #f3e8d6;
+      --paper-ink: #241e2b;
+      --paper-muted: #655966;
+      --paper-soft: #85746e;
+      --paper-accent: #b03a59;
+      --paper-accent-soft: rgba(176, 58, 89, 0.09);
+      --paper-accent-border: rgba(176, 58, 89, 0.22);
+      --paper-gold: #b89558;
+      --paper-gold-line: rgba(184, 149, 88, 0.36);
+      --paper-shadow: 0 30px 70px rgba(4, 7, 18, 0.58), 0 8px 24px rgba(4, 7, 18, 0.32);
+      --counter-tile-bg: rgba(184, 149, 88, 0.08);
+      --counter-tile-border: rgba(184, 149, 88, 0.28);
+      --chip-bg: rgba(20, 24, 38, 0.78);
+      --chip-border: rgba(216, 183, 126, 0.34);
+      --chip-text: #f3eadc;
+      --chip-hover: rgba(28, 34, 54, 0.92);
+    }
+
+    body[data-theme="midnight"] {
+      --paper-bg-1: #232840;
+      --paper-bg-2: #1b1f33;
+      --paper-ink: #f4eff5;
+      --paper-muted: #c2bccf;
+      --paper-soft: #9690a8;
+      --paper-accent: #e56484;
+      --paper-accent-soft: rgba(229, 100, 132, 0.11);
+      --paper-accent-border: rgba(229, 100, 132, 0.30);
+      --paper-gold: #d5b47a;
+      --paper-gold-line: rgba(213, 180, 122, 0.26);
+      --paper-shadow: 0 34px 80px rgba(4, 6, 14, 0.72), 0 0 0 1px rgba(213, 180, 122, 0.16);
+      --counter-tile-bg: rgba(255, 255, 255, 0.04);
+      --counter-tile-border: rgba(229, 100, 132, 0.22);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      background:
+        radial-gradient(ellipse 80% 55% at 50% 18%, var(--desk-glow), transparent 65%),
+        radial-gradient(ellipse 65% 45% at 80% 85%, var(--desk-gold-glow), transparent 70%),
+        radial-gradient(ellipse 75% 65% at 20% 80%, rgba(120, 138, 195, 0.09), transparent 70%),
+        linear-gradient(160deg, var(--desk-bg-2) 0%, var(--desk-bg-1) 55%, #0e111d 100%);
+      color: #f4eee4;
+      font-family: var(--font-ui);
+      overflow-x: hidden;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 16px 40px;
+    }
+
+    /* Subtle linen grain over backdrop */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+      z-index: 0;
+    }
+
+    /* Floating ambient particles canvas */
+    #ambient-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Top utility bar (minimal, appears gently) */
+    .topbar {
+      position: fixed;
+      top: max(14px, env(safe-area-inset-top));
+      inset-inline: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      z-index: 40;
+      pointer-events: none;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .top-btn {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: var(--chip-bg);
+      color: var(--chip-text);
+      border: 1px solid var(--chip-border);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.25s ease, transform 0.2s ease, opacity 0.4s ease, border-color 0.25s ease;
+    }
+
+    .top-btn:hover {
+      background: var(--chip-hover);
+      border-color: rgba(216, 183, 126, 0.48);
+      transform: translateY(-1px);
+    }
+
+    .top-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .top-btn svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+    }
+
+    .top-btn.is-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-6px);
+    }
+
+    /* Main stage */
+    .stage {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: calc(100dvh - 80px);
+    }
+
+    /* ============================
+       STAGE 1: SEALED ENVELOPE
+       ============================ */
+    .envelope-scene {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      padding: 52px 0 24px;
+      transition: opacity 0.7s ease, transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .envelope-scene.is-gone {
+      opacity: 0;
+      transform: scale(0.9) translateY(34px);
+      pointer-events: none;
+      position: absolute;
+      inset: 0;
+    }
+
+    .envelope-preheader {
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      animation: softRise 0.9s ease both;
+    }
+
+    .envelope-date-stamp {
+      font-size: 12.5px;
+      letter-spacing: 0.14em;
+      color: rgba(218, 188, 134, 0.85);
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .envelope-date-stamp::before,
+    .envelope-date-stamp::after {
+      content: "";
+      width: 24px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(218, 188, 134, 0.55), transparent);
+    }
+
+    .envelope-recipient {
+      font-family: var(--font-calligraphy);
+      font-size: clamp(26px, 6vw, 34px);
+      color: #f8f0e3;
+      font-weight: 400;
+      line-height: 1.5;
+      text-shadow: 0 2px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    .envelope-wrapper {
+      position: relative;
+      width: min(100%, 400px);
+      aspect-ratio: 1.54 / 1;
+      perspective: 1400px;
+      cursor: pointer;
+      outline: none;
+      border: none;
+      background: transparent;
+      padding: 0;
+      animation: envelopeFloat 5.2s ease-in-out infinite;
+    }
+
+    .envelope-scene.is-opening .envelope-wrapper {
+      animation: none;
+    }
+
+    .envelope-wrapper:focus-visible .envelope-shadow-base {
+      box-shadow: 0 0 0 3px rgba(229, 100, 132, 0.55), 0 32px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .envelope-shadow-base {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 10px;
+      box-shadow:
+        0 32px 65px rgba(3, 6, 16, 0.65),
+        0 12px 26px rgba(3, 6, 16, 0.42),
+        0 0 0 1px rgba(216, 183, 126, 0.24);
+      transform-style: preserve-3d;
+      transition: transform 0.35s ease;
+    }
+
+    .envelope-wrapper:hover .envelope-shadow-base {
+      transform: translateY(-4px);
+    }
+
+    .envelope-scene.is-opening .envelope-wrapper:hover .envelope-shadow-base {
+      transform: none;
+    }
+
+    /* Back interior layer */
+    .env-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      background:
+        linear-gradient(145deg, #272e4a 0%, #171c30 100%);
+      overflow: hidden;
+      z-index: 1;
+    }
+
+    .env-back::after {
+      content: "";
+      position: absolute;
+      inset: 8px;
+      border-radius: 6px;
+      border: 1px solid rgba(216, 183, 126, 0.14);
+    }
+
+    /* Peeking letter card inside the envelope */
+    .env-letter-peek {
+      position: absolute;
+      left: 6%;
+      right: 6%;
+      bottom: 8%;
+      height: 82%;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #fdf8f0 0%, #f1e6d2 100%);
+      box-shadow: 0 2px 16px rgba(0, 0, 0, 0.28);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      padding: 20px 18px 12px;
+      border: 1px solid rgba(184, 149, 88, 0.42);
+      transform: translateY(0);
+      transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .env-letter-peek-title {
+      font-family: var(--font-calligraphy);
+      font-size: clamp(20px, 4.8vw, 24px);
+      color: #2b2230;
+      margin-bottom: 6px;
+    }
+
+    .env-letter-peek-line {
+      width: 64%;
+      height: 1px;
+      background: rgba(184, 149, 88, 0.45);
+      margin-bottom: 8px;
+    }
+
+    .env-letter-peek-sub {
+      font-family: var(--font-letter);
+      font-size: 13.5px;
+      color: #7c6760;
+      text-align: center;
+    }
+
+    .envelope-scene.is-opening .env-letter-peek {
+      transform: translateY(-64%);
+    }
+
+    /* Front pocket SVG (left, right, bottom flaps) */
+    .env-pocket {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 3;
+      pointer-events: none;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    /* Front card label subtly stamped on pocket bottom */
+    .env-pocket-label {
+      position: absolute;
+      bottom: 13%;
+      left: 0;
+      right: 0;
+      z-index: 4;
+      text-align: center;
+      pointer-events: none;
+    }
+
+    .env-pocket-label span {
+      font-family: var(--font-ui);
+      font-size: 11.5px;
+      letter-spacing: 0.16em;
+      color: rgba(226, 200, 152, 0.72);
+      font-weight: 500;
+    }
+
+    /* 3D Top flap */
+    .env-flap-wrap {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 58%;
+      transform-origin: top center;
+      transform-style: preserve-3d;
+      transition: transform 0.85s cubic-bezier(0.32, 0.72, 0.24, 1);
+      z-index: 5;
+      pointer-events: none;
+    }
+
+    .envelope-scene.is-opening .env-flap-wrap {
+      transform: rotateX(176deg);
+    }
+
+    .envelope-scene.is-flap-behind .env-flap-wrap {
+      z-index: 1;
+    }
+
+    .env-flap-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    .env-flap-back {
+      transform: rotateX(180deg);
+    }
+
+    /* Wax Seal */
+    .wax-seal {
+      position: absolute;
+      left: 50%;
+      top: 52%;
+      transform: translate(-50%, -50%);
+      width: 78px;
+      height: 78px;
+      z-index: 7;
+      display: grid;
+      place-items: center;
+      pointer-events: none;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.38s ease;
+    }
+
+    .wax-seal-svg {
+      width: 100%;
+      height: 100%;
+      filter: drop-shadow(0 6px 12px rgba(8, 4, 14, 0.55));
+      transition: transform 0.35s ease;
+    }
+
+    .envelope-wrapper:hover .wax-seal-svg {
+      transform: scale(1.07);
+    }
+
+    .wax-seal::after {
+      content: "";
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 200, 212, 0.28);
+      animation: sealPulse 2.8s ease-in-out infinite;
+    }
+
+    .envelope-scene.is-opening .wax-seal {
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(1.28);
+    }
+
+    /* Hint below envelope */
+    .envelope-hint {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      color: rgba(235, 224, 206, 0.78);
+      font-size: 14px;
+      font-weight: 400;
+      animation: hintPulse 2.6s ease-in-out infinite;
+      cursor: pointer;
+    }
+
+    .envelope-hint small {
+      font-size: 12px;
+      color: rgba(216, 183, 126, 0.68);
+      letter-spacing: 0.04em;
+    }
+
+    /* ============================
+       STAGE 2: OPENED LETTER CARD
+       ============================ */
+    .letter-stage {
+      width: 100%;
+      max-width: 560px;
+      padding: 58px 0 24px;
+      display: none;
+      opacity: 0;
+      transform: translateY(34px) scale(0.97);
+      transition: opacity 0.85s ease, transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .letter-stage.is-mounted {
+      display: block;
+    }
+
+    .letter-stage.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .letter-card {
+      position: relative;
+      border-radius: 16px;
+      background: linear-gradient(175deg, var(--paper-bg-1) 0%, var(--paper-bg-2) 100%);
+      color: var(--paper-ink);
+      box-shadow: var(--paper-shadow);
+      padding: 48px 40px 44px;
+      overflow: hidden;
+      transition: background 0.45s ease, color 0.45s ease, box-shadow 0.45s ease;
+    }
+
+    /* Paper fiber overlay */
+    .letter-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23p)'/%3E%3C/svg%3E");
+    }
+
+    /* Double hairline invitation frame */
+    .letter-frame {
+      position: absolute;
+      inset: 14px;
+      border: 1px solid var(--paper-gold-line);
+      border-radius: 10px;
+      pointer-events: none;
+    }
+
+    .letter-frame::before {
+      content: "";
+      position: absolute;
+      inset: 4px;
+      border: 1px solid var(--paper-gold-line);
+      opacity: 0.48;
+      border-radius: 7px;
+    }
+
+    /* Corner botanical gold ornaments */
+    .corner {
+      position: absolute;
+      width: 28px;
+      height: 28px;
+      color: var(--paper-gold);
+      opacity: 0.72;
+      pointer-events: none;
+    }
+
+    .corner-tr { top: 10px; right: 10px; }
+    .corner-tl { top: 10px; left: 10px; transform: scaleX(-1); }
+    .corner-br { bottom: 10px; right: 10px; transform: scaleY(-1); }
+    .corner-bl { bottom: 10px; left: 10px; transform: scale(-1, -1); }
+
+    .letter-inner {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    /* Top miniature seal emblem & date */
+    .letter-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--paper-gold);
+      font-size: 12.5px;
+      letter-spacing: 0.14em;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .letter-kicker::before,
+    .letter-kicker::after {
+      content: "";
+      width: 22px;
+      height: 1px;
+      background: var(--paper-gold-line);
+    }
+
+    .date-ltr {
+      direction: ltr;
+      unicode-bidi: isolate;
+      display: inline-block;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Stagger reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.75s ease, transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .letter-stage.is-visible .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .letter-stage.is-visible .reveal.d1 { transition-delay: 0.10s; }
+    .letter-stage.is-visible .reveal.d2 { transition-delay: 0.22s; }
+    .letter-stage.is-visible .reveal.d3 { transition-delay: 0.34s; }
+    .letter-stage.is-visible .reveal.d4 { transition-delay: 0.48s; }
+    .letter-stage.is-visible .reveal.d5 { transition-delay: 0.62s; }
+    .letter-stage.is-visible .reveal.d6 { transition-delay: 0.76s; }
+    .letter-stage.is-visible .reveal.d7 { transition-delay: 0.90s; }
+
+    /* Main Title */
+    .letter-title {
+      font-family: var(--font-calligraphy);
+      font-size: clamp(34px, 8.5vw, 48px);
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--paper-ink);
+      margin-bottom: 22px;
+    }
+
+    /* Opening lines */
+    .letter-lead {
+      font-family: var(--font-letter);
+      font-size: clamp(19px, 4.6vw, 22px);
+      line-height: 1.95;
+      color: var(--paper-ink);
+      max-width: 440px;
+    }
+
+    .letter-lead .salutation {
+      font-weight: 700;
+      font-size: clamp(20px, 4.9vw, 24px);
+      margin-bottom: 2px;
+    }
+
+    .letter-since-label {
+      margin-top: 14px;
+      font-family: var(--font-letter);
+      font-size: clamp(17.5px, 4.2vw, 20px);
+      color: var(--paper-muted);
+    }
+
+    /* ============================
+       LIVE REAL-TIME COUNTER
+       ============================ */
+    .counter-block {
+      width: 100%;
+      margin: 16px 0 20px;
+      padding: 22px 18px 20px;
+      border-radius: 14px;
+      background: var(--paper-accent-soft);
+      border: 1px solid var(--paper-accent-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .counter-hero {
+      display: flex;
+      align-items: baseline;
+      justify-content: center;
+      gap: 10px;
+      line-height: 1;
+    }
+
+    .counter-days {
+      font-family: var(--font-ui);
+      font-size: clamp(50px, 13vw, 68px);
+      font-weight: 700;
+      color: var(--paper-accent);
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+      text-shadow: 0 2px 16px rgba(176, 58, 89, 0.16);
+    }
+
+    .counter-days-unit {
+      font-family: var(--font-letter);
+      font-size: clamp(20px, 5vw, 25px);
+      color: var(--paper-ink);
+      font-weight: 400;
+    }
+
+    /* Live HMS row */
+    .counter-hms {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+      width: 100%;
+      max-width: 310px;
+      direction: rtl;
+    }
+
+    .hms-tile {
+      background: var(--counter-tile-bg);
+      border: 1px solid var(--counter-tile-border);
+      border-radius: 10px;
+      padding: 9px 6px 8px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+      direction: rtl;
+    }
+
+    .hms-val {
+      font-family: var(--font-ui);
+      font-size: clamp(20px, 5.2vw, 25px);
+      font-weight: 700;
+      color: var(--paper-ink);
+      font-variant-numeric: tabular-nums;
+      line-height: 1.2;
+      direction: ltr;
+    }
+
+    .hms-val.is-tick {
+      animation: secTick 0.35s ease;
+    }
+
+    .hms-label {
+      font-family: var(--font-ui);
+      font-size: 12px;
+      color: var(--paper-muted);
+      font-weight: 500;
+    }
+
+    .counter-breakdown {
+      font-family: var(--font-ui);
+      font-size: 13px;
+      color: var(--paper-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      line-height: 1.5;
+    }
+
+    .live-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--paper-accent);
+      display: inline-block;
+      flex-shrink: 0;
+      animation: livePulse 1.6s ease-in-out infinite;
+    }
+
+    /* Decorative divider */
+    .ornament-divider {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      width: 100%;
+      max-width: 240px;
+      margin: 6px 0 24px;
+      color: var(--paper-gold);
+    }
+
+    .ornament-divider::before,
+    .ornament-divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--paper-gold-line), transparent);
+    }
+
+    .ornament-divider svg {
+      width: 15px;
+      height: 15px;
+      color: var(--paper-accent);
+      opacity: 0.85;
+      flex-shrink: 0;
+    }
+
+    /* Letter body paragraphs */
+    .letter-body {
+      font-family: var(--font-letter);
+      font-size: clamp(19px, 4.7vw, 22px);
+      line-height: 2.02;
+      color: var(--paper-ink);
+      max-width: 440px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .letter-body p {
+      font-weight: 400;
+      text-wrap: balance;
+    }
+
+    .letter-closing {
+      margin-top: 2px;
+      font-family: var(--font-letter);
+      font-size: clamp(20px, 5vw, 23px);
+      font-weight: 700;
+      color: var(--paper-accent);
+      line-height: 1.9;
+    }
+
+    /* Bottom miniature footer inside letter */
+    .letter-footer {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--paper-gold-line);
+      width: 100%;
+      max-width: 360px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: var(--paper-soft);
+      font-size: 12.5px;
+    }
+
+    .letter-footer-note {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: var(--font-ui);
+    }
+
+    /* Bottom action outside card */
+    .below-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+
+    .footer-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--chip-bg);
+      color: var(--chip-text);
+      border: 1px solid var(--chip-border);
+      border-radius: 999px;
+      padding: 9px 18px;
+      font-family: var(--font-ui);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      transition: background 0.25s ease, transform 0.2s ease, border-color 0.25s ease;
+    }
+
+    .footer-btn:hover {
+      background: var(--chip-hover);
+      border-color: rgba(216, 183, 126, 0.52);
+      transform: translateY(-1px);
+    }
+
+    .footer-btn svg {
+      width: 14px;
+      height: 14px;
+    }
+
+    /* Keyframes */
+    @keyframes envelopeFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @keyframes sealPulse {
+      0%, 100% { transform: scale(0.96); opacity: 0.25; }
+      50% { transform: scale(1.13); opacity: 0.55; }
+    }
+
+    @keyframes hintPulse {
+      0%, 100% { opacity: 0.65; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes softRise {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes livePulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.35; transform: scale(0.8); }
+    }
+
+    @keyframes secTick {
+      0% { opacity: 0.55; transform: translateY(-2px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 480px) {
+      body {
+        padding: 16px 12px 32px;
+      }
+
+      .letter-card {
+        padding: 38px 22px 34px;
+        border-radius: 14px;
+      }
+
+      .letter-frame {
+        inset: 10px;
+      }
+
+      .corner {
+        width: 22px;
+        height: 22px;
+      }
+
+      .corner-tr { top: 7px; right: 7px; }
+      .corner-tl { top: 7px; left: 7px; }
+      .corner-br { bottom: 7px; right: 7px; }
+      .corner-bl { bottom: 7px; left: 7px; }
+
+      .counter-block {
+        padding: 18px 12px 16px;
+      }
+
+      .counter-hms {
+        gap: 7px;
+      }
+
+      .wax-seal {
+        width: 68px;
+        height: 68px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.15s !important;
+      }
+    }
+  </style>
+</head>
+<body data-theme="ivory">
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+
+  <!-- Minimal top bar -->
+  <header class="topbar">
+    <button
+      id="btn-close-top"
+      class="top-btn is-hidden"
+      type="button"
+      aria-label="إعادة إغلاق الظرف"
+    >
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="2" y="4" width="20" height="16" rx="2.5"></rect>
+        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+      </svg>
+      <span>إغلاق الظرف</span>
+    </button>
+
+    <button
+      id="btn-theme"
+      class="top-btn"
+      type="button"
+      aria-label="تغيير لون الورقة"
+      style="margin-inline-start: auto;"
+    >
+      <svg id="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+      </svg>
+      <svg id="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
+        <circle cx="12" cy="12" r="4"></circle>
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+      </svg>
+      <span id="theme-label">ليلي</span>
+    </button>
+  </header>
+
+  <main class="stage">
+    <!-- ==============================
+         STAGE 1: SEALED INVITATION ENVELOPE
+         ============================== -->
+    <section id="envelope-scene" class="envelope-scene" aria-label="ظرف رسالة مغلق">
+      <div class="envelope-preheader">
+        <div class="envelope-date-stamp">
+          <span class="date-ltr">1 / 11 / 2022</span>
+        </div>
+        <h2 class="envelope-recipient">إلى فطومة</h2>
+      </div>
+
+      <button
+        id="open-envelope-btn"
+        class="envelope-wrapper"
+        type="button"
+        aria-label="افتح الرسالة"
+      >
+        <div class="envelope-shadow-base">
+          <!-- Envelope back wall -->
+          <div class="env-back"></div>
+
+          <!-- Peeking letter -->
+          <div class="env-letter-peek" aria-hidden="true">
+            <div class="env-letter-peek-title">غريبي المفضل</div>
+            <div class="env-letter-peek-line"></div>
+            <div class="env-letter-peek-sub">يا فطومة، رسالة من القلب…</div>
+          </div>
+
+          <!-- Front pocket (left, right, bottom flaps) -->
+          <svg class="env-pocket" viewBox="0 0 400 260" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="pocketLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#1f2640" />
+                <stop offset="100%" stop-color="#161b2f" />
+              </linearGradient>
+              <linearGradient id="pocketRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#222a46" />
+                <stop offset="100%" stop-color="#171c31" />
+              </linearGradient>
+              <linearGradient id="pocketBottom" x1="50%" y1="0%" x2="50%" y2="100%">
+                <stop offset="0%" stop-color="#262e4b" />
+                <stop offset="100%" stop-color="#181e34" />
+              </linearGradient>
+              <linearGradient id="goldEdge" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="rgba(216,183,126,0.08)" />
+                <stop offset="50%" stop-color="rgba(216,183,126,0.45)" />
+                <stop offset="100%" stop-color="rgba(216,183,126,0.08)" />
+              </linearGradient>
+            </defs>
+            <!-- Left flap -->
+            <polygon points="0,0 205,135 0,260" fill="url(#pocketLeft)" />
+            <!-- Right flap -->
+            <polygon points="400,0 195,135 400,260" fill="url(#pocketRight)" />
+            <!-- Bottom flap with subtle shadow -->
+            <polygon points="0,260 200,124 400,260" fill="url(#pocketBottom)" />
+            <!-- Delicate gold seam highlights -->
+            <polyline points="0,260 200,124 400,260" fill="none" stroke="url(#goldEdge)" stroke-width="1.2" />
+            <line x1="0" y1="0" x2="195" y2="128" stroke="rgba(216,183,126,0.16)" stroke-width="1" />
+            <line x1="400" y1="0" x2="205" y2="128" stroke="rgba(216,183,126,0.16)" stroke-width="1" />
+          </svg>
+
+          <div class="env-pocket-label" aria-hidden="true">
+            <span>دعوة لقراءة رسالة خاصة</span>
+          </div>
+
+          <!-- 3D Top flap -->
+          <div class="env-flap-wrap" aria-hidden="true">
+            <!-- Outer front face of top flap -->
+            <svg class="env-flap-face" viewBox="0 0 400 151" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="flapOuter" x1="50%" y1="0%" x2="50%" y2="100%">
+                  <stop offset="0%" stop-color="#283150" />
+                  <stop offset="100%" stop-color="#1c2238" />
+                </linearGradient>
+                <filter id="flapShadow" x="-10%" y="-10%" width="120%" height="140%">
+                  <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#050812" flood-opacity="0.45" />
+                </filter>
+              </defs>
+              <polygon points="0,0 400,0 200,143" fill="url(#flapOuter)" filter="url(#flapShadow)" />
+              <polyline points="0,0 200,143 400,0" fill="none" stroke="rgba(216,183,126,0.48)" stroke-width="1.4" />
+              <polyline points="18,8 200,132 382,8" fill="none" stroke="rgba(216,183,126,0.18)" stroke-width="0.9" />
+            </svg>
+
+            <!-- Inner liner back face of top flap -->
+            <svg class="env-flap-face env-flap-back" viewBox="0 0 400 151" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="flapInner" x1="50%" y1="0%" x2="50%" y2="100%">
+                  <stop offset="0%" stop-color="#efe3cd" />
+                  <stop offset="100%" stop-color="#e3d3b8" />
+                </linearGradient>
+              </defs>
+              <polygon points="0,0 400,0 200,143" fill="url(#flapInner)" />
+              <polyline points="0,0 200,143 400,0" fill="none" stroke="rgba(184,149,88,0.45)" stroke-width="1.2" />
+            </svg>
+          </div>
+
+          <!-- Crimson-Rose Wax Seal -->
+          <div class="wax-seal" aria-hidden="true">
+            <svg class="wax-seal-svg" viewBox="0 0 100 100">
+              <defs>
+                <radialGradient id="waxBody" cx="36%" cy="32%" r="68%">
+                  <stop offset="0%" stop-color="#d8607a" />
+                  <stop offset="50%" stop-color="#a2324c" />
+                  <stop offset="100%" stop-color="#691a2d" />
+                </radialGradient>
+                <radialGradient id="waxRim" cx="30%" cy="25%" r="75%">
+                  <stop offset="0%" stop-color="#ec8aa0" />
+                  <stop offset="45%" stop-color="#8c263e" />
+                  <stop offset="100%" stop-color="#4e1120" />
+                </radialGradient>
+              </defs>
+              <!-- Organic wax blob edge -->
+              <path
+                d="M50,6 C58,5 64,9 71,12 C79,16 88,21 90,30 C92,38 96,45 94,54 C92,63 90,71 84,78 C77,86 70,92 60,92 C52,92 45,96 36,93 C28,90 19,86 14,78 C8,70 6,62 6,52 C6,42 8,33 13,25 C19,17 26,11 35,8 C41,6 45,7 50,6 Z"
+                fill="url(#waxBody)"
+              />
+              <!-- Inner stamped ring -->
+              <circle cx="50" cy="50" r="32" fill="none" stroke="url(#waxRim)" stroke-width="3.5" opacity="0.9" />
+              <circle cx="50" cy="50" r="28" fill="none" stroke="rgba(255,218,226,0.28)" stroke-width="1" />
+              <!-- Subtle heart emblem embossed -->
+              <path
+                d="M50 65 C50 65 32 54.2 32 42.6 C32 36.8 36.4 32.5 41.8 32.5 C45.4 32.5 48.3 34.6 50 37.5 C51.7 34.6 54.6 32.5 58.2 32.5 C63.6 32.5 68 36.8 68 42.6 C68 54.2 50 65 50 65 Z"
+                fill="rgba(78, 17, 32, 0.42)"
+                transform="translate(0, 1.4)"
+              />
+              <path
+                d="M50 64 C50 64 33 53.5 33 42.4 C33 37.1 37.1 33 42.1 33 C45.5 33 48.3 34.9 50 37.7 C51.7 34.9 54.5 33 57.9 33 C62.9 33 67 37.1 67 42.4 C67 53.5 50 64 50 64 Z"
+                fill="#f6cfd7"
+                opacity="0.88"
+              />
+              <!-- Gloss reflection -->
+              <ellipse cx="34" cy="28" rx="9" ry="4.5" transform="rotate(-32 34 28)" fill="rgba(255,230,236,0.26)" />
+            </svg>
+          </div>
+        </div>
+      </button>
+
+      <div id="envelope-hint" class="envelope-hint" role="button" tabindex="0" aria-label="اضغط على الختم لفتح الرسالة">
+        <span>اضغط على الختم لفتح الرسالة</span>
+        <small>عداد الأيام يعمل بالوقت المباشر</small>
+      </div>
+    </section>
+
+    <!-- ==============================
+         STAGE 2: OPENED LETTER
+         ============================== -->
+    <section id="letter-stage" class="letter-stage" aria-label="محتوى الرسالة">
+      <article class="letter-card">
+        <div class="letter-frame" aria-hidden="true"></div>
+
+        <!-- Ornamental gold corners -->
+        <svg class="corner corner-tr" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M3 3h20M3 3v20" stroke="currentColor" stroke-width="1.2" opacity="0.8" />
+          <path d="M3 13c6 0 10-4 10-10" stroke="currentColor" stroke-width="1" />
+          <circle cx="8" cy="8" r="1.4" fill="currentColor" />
+        </svg>
+        <svg class="corner corner-tl" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M3 3h20M3 3v20" stroke="currentColor" stroke-width="1.2" opacity="0.8" />
+          <path d="M3 13c6 0 10-4 10-10" stroke="currentColor" stroke-width="1" />
+          <circle cx="8" cy="8" r="1.4" fill="currentColor" />
+        </svg>
+        <svg class="corner corner-br" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M3 3h20M3 3v20" stroke="currentColor" stroke-width="1.2" opacity="0.8" />
+          <path d="M3 13c6 0 10-4 10-10" stroke="currentColor" stroke-width="1" />
+          <circle cx="8" cy="8" r="1.4" fill="currentColor" />
+        </svg>
+        <svg class="corner corner-bl" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M3 3h20M3 3v20" stroke="currentColor" stroke-width="1.2" opacity="0.8" />
+          <path d="M3 13c6 0 10-4 10-10" stroke="currentColor" stroke-width="1" />
+          <circle cx="8" cy="8" r="1.4" fill="currentColor" />
+        </svg>
+
+        <div class="letter-inner">
+          <div class="letter-kicker reveal d1">
+            <span class="date-ltr">1 / 11 / 2022</span>
+          </div>
+
+          <h1 class="letter-title reveal d1">غريبي المفضل</h1>
+
+          <div class="letter-lead reveal d2">
+            <p class="salutation">يا فطومة،</p>
+            <p>يوم <span class="date-ltr">1/11/2022</span> قلتلك «بحبك» لأول مرة.</p>
+            <p class="letter-since-label">ومن أول «بحبك» عدّى</p>
+          </div>
+
+          <!-- Live Real-Time Counter -->
+          <div class="counter-block reveal d3" aria-live="polite" aria-label="عدّاد الوقت المباشر">
+            <div class="counter-hero">
+              <span id="cnt-days" class="counter-days">----</span>
+              <span class="counter-days-unit">يوم</span>
+            </div>
+
+            <div class="counter-hms">
+              <div class="hms-tile">
+                <span id="cnt-hours" class="hms-val">--</span>
+                <span class="hms-label">ساعة</span>
+              </div>
+              <div class="hms-tile">
+                <span id="cnt-minutes" class="hms-val">--</span>
+                <span class="hms-label">دقيقة</span>
+              </div>
+              <div class="hms-tile">
+                <span id="cnt-seconds" class="hms-val">--</span>
+                <span class="hms-label">ثانية</span>
+              </div>
+            </div>
+
+            <div class="counter-breakdown">
+              <span class="live-dot" aria-hidden="true"></span>
+              <span id="cnt-breakdown">جاري الحساب بتوقيت القاهرة…</span>
+            </div>
+          </div>
+
+          <!-- Ornamental Heart Divider -->
+          <div class="ornament-divider reveal d4" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 20.5s-7.5-4.6-9.6-9.3C.9 7.8 3.1 4.5 6.8 4.5c2 0 3.7 1.1 5.2 2.9 1.5-1.8 3.2-2.9 5.2-2.9 3.7 0 5.9 3.3 4.4 6.7-2.1 4.7-9.6 9.3-9.6 9.3z" />
+            </svg>
+          </div>
+
+          <!-- Exact Message Text -->
+          <div class="letter-body">
+            <p class="reveal d4">
+              كنت أتمنى إنك تكوني معايا في السنة الجديدة<br />
+              علشان أقولك بدأنا السنة مع بعض زي كل سنة،<br />
+              بس للأسف الدنيا بعدتنا.
+            </p>
+
+            <p class="reveal d5">
+              وقبل ما تنتهي السنة عايز أقولك إن عمرك ما<br />
+              بتفارقي بالي، ولا هتفارقي بالي مهما حصل.
+            </p>
+
+            <p class="reveal d6">
+              واضح إن في ناس عمرها ما بتخرج من القلب،<br />
+              مهما عدت الأيام ومهما الحياة خدتنا في طرق<br />
+              مختلفة.
+            </p>
+
+            <p class="letter-closing reveal d7">
+              وهفضل لغاية آخر يوم عايشه أحبك فيه.
+            </p>
+          </div>
+
+          <footer class="letter-footer reveal d7">
+            <span class="letter-footer-note" id="cairo-clock-line">
+              <span id="cairo-date-text"></span>
+              <span aria-hidden="true">•</span>
+              <span id="cairo-time-text" class="date-ltr"></span>
+              <span>بتوقيت القاهرة</span>
+            </span>
+          </footer>
+        </div>
+      </article>
+
+      <div class="below-actions reveal d7">
+        <button id="btn-replay" class="footer-btn" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2.5"></rect>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+          </svg>
+          <span>إعادة إغلاق الظرف</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* -----------------------------------------
+         1. Live Real-Time Counter since 1/11/2022
+            (Egypt local midnight UTC+2; no DST in 2022)
+         ----------------------------------------- */
+      const START_DATE = new Date("2022-11-01T00:00:00+02:00");
+      const START_CAIRO = { year: 2022, month: 11, day: 1 };
+
+      const elDays = document.getElementById("cnt-days");
+      const elHours = document.getElementById("cnt-hours");
+      const elMinutes = document.getElementById("cnt-minutes");
+      const elSeconds = document.getElementById("cnt-seconds");
+      const elBreakdown = document.getElementById("cnt-breakdown");
+      const elCairoDate = document.getElementById("cairo-date-text");
+      const elCairoTime = document.getElementById("cairo-time-text");
+
+      const cairoDatePartsFmt = new Intl.DateTimeFormat("en-US", {
+        timeZone: "Africa/Cairo",
+        year: "numeric",
+        month: "numeric",
+        day: "numeric"
+      });
+
+      const cairoReadableFmt = new Intl.DateTimeFormat("ar-EG", {
+        timeZone: "Africa/Cairo",
+        day: "numeric",
+        month: "long",
+        year: "numeric",
+        numberingSystem: "latn"
+      });
+
+      const cairoTimeFmt = new Intl.DateTimeFormat("en-GB", {
+        timeZone: "Africa/Cairo",
+        hour: "2-digit",
+        minute: "2-digit",
+        second: "2-digit",
+        hour12: false
+      });
+
+      function pad2(n) {
+        return String(n).padStart(2, "0");
+      }
+
+      function formatYears(n) {
+        if (n === 1) return "سنة";
+        if (n === 2) return "سنتان";
+        if (n >= 3 && n <= 10) return n + " سنوات";
+        return n + " سنة";
+      }
+
+      function formatMonths(n) {
+        if (n === 1) return "شهر";
+        if (n === 2) return "شهران";
+        if (n >= 3 && n <= 10) return n + " أشهر";
+        return n + " شهر";
+      }
+
+      function formatDays(n) {
+        if (n === 1) return "يوم";
+        if (n === 2) return "يومان";
+        if (n >= 3 && n <= 10) return n + " أيام";
+        return n + " يوم";
+      }
+
+      function getCairoCalendarDiff(now) {
+        const parts = cairoDatePartsFmt.formatToParts(now);
+        const map = {};
+        for (const p of parts) {
+          if (p.type !== "literal") map[p.type] = Number(p.value);
+        }
+
+        let years = map.year - START_CAIRO.year;
+        let months = map.month - START_CAIRO.month;
+        let days = map.day - START_CAIRO.day;
+
+        if (days < 0) {
+          months -= 1;
+          const prevMonthLastDay = new Date(Date.UTC(map.year, map.month - 1, 0)).getUTCDate();
+          days += prevMonthLastDay;
+        }
+        if (months < 0) {
+          years -= 1;
+          months += 12;
+        }
+
+        const chunks = [];
+        if (years > 0) chunks.push(formatYears(years));
+        if (months > 0) chunks.push(formatMonths(months));
+        if (days > 0) chunks.push(formatDays(days));
+        return chunks.join(" و");
+      }
+
+      let lastSec = -1;
+
+      function updateCounter() {
+        const now = new Date();
+        const diffMs = Math.max(0, now.getTime() - START_DATE.getTime());
+        const totalSeconds = Math.floor(diffMs / 1000);
+
+        const days = Math.floor(totalSeconds / 86400);
+        const hours = Math.floor((totalSeconds % 86400) / 3600);
+        const minutes = Math.floor((totalSeconds % 3600) / 60);
+        const seconds = totalSeconds % 60;
+
+        elDays.textContent = days.toLocaleString("en-US");
+        elHours.textContent = pad2(hours);
+        elMinutes.textContent = pad2(minutes);
+        elSeconds.textContent = pad2(seconds);
+
+        if (lastSec !== -1 && lastSec !== seconds) {
+          elSeconds.classList.remove("is-tick");
+          void elSeconds.offsetWidth;
+          elSeconds.classList.add("is-tick");
+        }
+        lastSec = seconds;
+
+        const breakdownText = getCairoCalendarDiff(now);
+        elBreakdown.textContent = breakdownText
+          ? breakdownText + " • والوقت لسه بيعد"
+          : "الوقت بيعد مباشر بتوقيت القاهرة";
+
+        elCairoDate.textContent = cairoReadableFmt.format(now);
+        elCairoTime.textContent = cairoTimeFmt.format(now);
+      }
+
+      updateCounter();
+      setInterval(updateCounter, 1000);
+
+      /* -----------------------------------------
+         2. Ambient floating dust & wax-break sparks
+         ----------------------------------------- */
+      const canvas = document.getElementById("ambient-canvas");
+      const ctx = canvas.getContext("2d");
+      const reducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      let width = 0;
+      let height = 0;
+      const motes = [];
+      const sparks = [];
+
+      function resizeCanvas() {
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+      }
+
+      function initMotes() {
+        motes.length = 0;
+        const count = Math.min(34, Math.max(16, Math.floor((window.innerWidth * window.innerHeight) / 32000)));
+        for (let i = 0; i < count; i++) {
+          motes.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: Math.random() * 1.9 + 0.7,
+            vx: (Math.random() - 0.5) * 0.2,
+            vy: -(Math.random() * 0.25 + 0.08),
+            alpha: Math.random() * 0.35 + 0.12,
+            rose: Math.random() > 0.45
+          });
+        }
+      }
+
+      function emitSealBurst() {
+        if (reducedMotion) return;
+        const rect = document.getElementById("open-envelope-btn").getBoundingClientRect();
+        const cx = rect.left + rect.width * 0.5;
+        const cy = rect.top + rect.height * 0.52;
+
+        for (let i = 0; i < 28; i++) {
+          const angle = Math.random() * Math.PI * 2;
+          const speed = Math.random() * 2.8 + 1.0;
+          sparks.push({
+            x: cx,
+            y: cy,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed - 0.8,
+            r: Math.random() * 2.4 + 1.0,
+            alpha: 0.9,
+            decay: Math.random() * 0.018 + 0.012,
+            rose: Math.random() > 0.42
+          });
+        }
+      }
+
+      function animateCanvas() {
+        ctx.clearRect(0, 0, width, height);
+
+        for (const m of motes) {
+          m.x += m.vx;
+          m.y += m.vy;
+          if (m.y < -10) {
+            m.y = height + 10;
+            m.x = Math.random() * width;
+          }
+          if (m.x < -10) m.x = width + 10;
+          if (m.x > width + 10) m.x = -10;
+
+          ctx.beginPath();
+          ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+          ctx.fillStyle = m.rose
+            ? `rgba(229, 128, 152, ${m.alpha})`
+            : `rgba(226, 196, 140, ${m.alpha})`;
+          ctx.fill();
+        }
+
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const s = sparks[i];
+          s.x += s.vx;
+          s.y += s.vy;
+          s.vy += 0.03;
+          s.alpha -= s.decay;
+          if (s.alpha <= 0) {
+            sparks.splice(i, 1);
+            continue;
+          }
+          ctx.beginPath();
+          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+          ctx.fillStyle = s.rose
+            ? `rgba(235, 112, 142, ${s.alpha})`
+            : `rgba(238, 208, 148, ${s.alpha})`;
+          ctx.fill();
+        }
+
+        requestAnimationFrame(animateCanvas);
+      }
+
+      resizeCanvas();
+      initMotes();
+      window.addEventListener("resize", () => {
+        resizeCanvas();
+        initMotes();
+      });
+      if (!reducedMotion) {
+        requestAnimationFrame(animateCanvas);
+      }
+
+      /* -----------------------------------------
+         3. Envelope open / close choreography
+         ----------------------------------------- */
+      const envScene = document.getElementById("envelope-scene");
+      const openBtn = document.getElementById("open-envelope-btn");
+      const envHint = document.getElementById("envelope-hint");
+      const letterStage = document.getElementById("letter-stage");
+      const btnCloseTop = document.getElementById("btn-close-top");
+      const btnReplay = document.getElementById("btn-replay");
+
+      let isAnimating = false;
+      let isOpen = false;
+      let timers = [];
+
+      function clearTimers() {
+        for (const t of timers) clearTimeout(t);
+        timers = [];
+      }
+
+      function openEnvelope() {
+        if (isAnimating || isOpen) return;
+        isAnimating = true;
+
+        emitSealBurst();
+        envScene.classList.add("is-opening");
+
+        // After flap crosses 90deg, move it behind peeking letter
+        timers.push(setTimeout(() => {
+          envScene.classList.add("is-flap-behind");
+        }, 360));
+
+        // Mount full letter & gracefully fade envelope out
+        timers.push(setTimeout(() => {
+          envScene.classList.add("is-gone");
+          letterStage.classList.add("is-mounted");
+          window.scrollTo({ top: 0, behavior: "instant" });
+
+          requestAnimationFrame(() => {
+            requestAnimationFrame(() => {
+              letterStage.classList.add("is-visible");
+              btnCloseTop.classList.remove("is-hidden");
+              isOpen = true;
+              isAnimating = false;
+            });
+          });
+        }, reducedMotion ? 120 : 1080));
+      }
+
+      function closeEnvelope() {
+        if (isAnimating || !isOpen) return;
+        isAnimating = true;
+        clearTimers();
+
+        btnCloseTop.classList.add("is-hidden");
+        letterStage.classList.remove("is-visible");
+
+        timers.push(setTimeout(() => {
+          letterStage.classList.remove("is-mounted");
+          envScene.classList.remove("is-gone", "is-flap-behind", "is-opening");
+          window.scrollTo({ top: 0, behavior: "smooth" });
+          isOpen = false;
+          isAnimating = false;
+        }, reducedMotion ? 120 : 520));
+      }
+
+      openBtn.addEventListener("click", openEnvelope);
+      envHint.addEventListener("click", openEnvelope);
+      envHint.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openEnvelope();
+        }
+      });
+      btnCloseTop.addEventListener("click", closeEnvelope);
+      btnReplay.addEventListener("click", closeEnvelope);
+
+      /* -----------------------------------------
+         4. Letter theme toggle (Ivory <-> Midnight)
+         ----------------------------------------- */
+      const btnTheme = document.getElementById("btn-theme");
+      const iconMoon = document.getElementById("theme-icon-moon");
+      const iconSun = document.getElementById("theme-icon-sun");
+      const themeLabel = document.getElementById("theme-label");
+
+      btnTheme.addEventListener("click", () => {
+        const isMidnight = document.body.getAttribute("data-theme") === "midnight";
+        if (isMidnight) {
+          document.body.setAttribute("data-theme", "ivory");
+          iconMoon.style.display = "block";
+          iconSun.style.display = "none";
+          themeLabel.textContent = "ليلي";
+        } else {
+          document.body.setAttribute("data-theme", "midnight");
+          iconMoon.style.display = "none";
+          iconSun.style.display = "block";
+          themeLabel.textContent = "كريمي";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
